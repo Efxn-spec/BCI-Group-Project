@@ -17,7 +17,17 @@ desktop.ini
 .vscode/
 .idea/
 
-# Python (if anyone plots figures later)
+# Python
 __pycache__/
 .venv/
+venv/
 .ipynb_checkpoints/
+
+# EEG data: too large for git. Everyone downloads it (see assignment-2/README.md)
+assignment-*/data/
+*.edf
+*.edf.event
+*.fif
+*.npz
+*.npy
+*.crdownload

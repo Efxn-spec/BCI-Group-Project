@@ -3,7 +3,8 @@
 Group workspace for a university **Brain–Computer Interaction (BCI)** course, Semester 2026/2027-1.
 
 - **Assignment 1** — Technical Research Report (literature review), due **Week 8**: [`assignment-1/`](assignment-1/)
-- **Assignment 2** — continues from Assignment 1 (brief not released yet): [`assignment-2/`](assignment-2/)
+- **Assignment 2** — explain and implement EEG signal processing on the PhysioNet EEG dataset and establish baseline results: [`assignment-2/`](assignment-2/)
+- **Final PMA** — improve on the baseline with alternative methods and compare: [`final-pma/`](final-pma/)
 
 **Topic:** T6 – Cognitive-State Monitoring (attention, mental workload, fatigue, concentration, vigilance)
 **Approval status:** ☐ pending  ☐ approved by lecturer on ____
@@ -15,14 +16,14 @@ Group workspace for a university **Brain–Computer Interaction (BCI)** course, 
 
 ## Team
 
-| # | Name | GitHub username | Main responsibility (Assignment 1) |
-|---|------|-----------------|------------------------------------|
-| 1 | | | Lead / editor — Abstract, I, II, VII, references |
-| 2 | | | III Taxonomy + neurophysiological markers |
-| 3 | | | IV Technical mapping (pipeline, classical ML, evaluation) |
-| 4 | | | IV Deep learning + V Comparison + VI Challenges |
+| # | Name | GitHub username | Assignment 1 | Assignment 2 |
+|---|------|-----------------|--------------|--------------|
+| 1 | | | Lead / editor — Abstract, I, II, VII, references | Lead — dataset, loading, visualisation, report assembly |
+| 2 | | | III Taxonomy + neurophysiological markers | Preprocessing — detrend, notch, band-pass, spectra |
+| 3 | | | IV Technical mapping (pipeline, classical ML, evaluation) | Epochs + features — band power, CSP |
+| 4 | | | IV Deep learning + V Comparison + VI Challenges | Classification + evaluation — LDA, CV, chance level |
 
-Full role split, timeline and meeting log: [`assignment-1/team-plan.md`](assignment-1/team-plan.md)
+Full role splits, timelines and meeting logs: [`assignment-1/team-plan.md`](assignment-1/team-plan.md), [`assignment-2/team-plan.md`](assignment-2/team-plan.md)
 
 ## Repository map
 
@@ -43,7 +44,15 @@ assignment-1/
 ├── report/outline.md          Part B skeleton (sections I–VII, owners, marks)
 ├── presentation/plan.md       Part C slide plan and speaking roles
 └── reflections/TEMPLATE.md    Part D headings only (reflections stay OFF this repo)
-assignment-2/                  placeholder until the brief is released
+assignment-2/
+├── README.md                  what was asked, pipeline, headline results, how to run
+├── dataset.md                 PhysioNet EEGMMIDB facts, runs/labels, citation
+├── team-plan.md               roles, tasks, timeline
+├── methods/pipeline-explained.md  every processing step explained (+ oral questions)
+├── code/                      Python pipeline (MNE + scikit-learn)
+├── results/                   baseline tables + figures
+└── data/                      EEG files (NOT committed; see assignment-2/README.md)
+final-pma/README.md            ideas + fair-comparison rules for the final project
 ```
 
 ## Ground rules (this repository is PUBLIC)
@@ -53,8 +62,9 @@ assignment-2/                  placeholder until the brief is released
 3. **No lecturer materials.** Do not upload the assignment brief, slides or marking schemes. Our own summary is enough.
 4. **Individual work stays private.** Part D reflections are individual and graded, so keep them in your own drive, not here (blocked by `.gitignore`).
 5. **Every claim needs a source and a page/section number** in the notes, e.g. `[1, p.807]`. Made-up references, uncited copying and unsupported claims are penalised.
-6. **AI-tool use:** the starter notes here were drafted with AI assistance from the papers. Treat them as reading aids: check each statement against the paper, rewrite in your own words, and follow the course AI-use policy.
+6. **AI-tool use:** the starter notes, code and explanations here were drafted with AI assistance (from the papers and the lecturer's examples). Treat them as learning aids: check each statement, make sure you can run and explain every line of code, rewrite in your own words, and follow the course AI-use policy.
 7. **Academic integrity:** this repo is public to show our process. Students from other groups must not copy it; cite it if you use it.
+8. **No EEG data in git.** Recordings and processed arrays are blocked by `.gitignore`. Everyone keeps their own copy under `assignment-2/data/`. The lecturer's example programs stay on the group drive too (rule 3).
 
 ## How to contribute
 
