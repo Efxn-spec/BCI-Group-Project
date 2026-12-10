@@ -12,10 +12,10 @@ Study existing **review papers** on our topic, sort the techniques into a **taxo
 
 ### Paper rules (brief §4)
 
-- [ ] Start with **one review paper supplied by the lecturer** → which of ours is it? ____
-- [ ] Find **at least one more** review paper ourselves
+- [x] Lecturer did **not** supply a starting paper for T6, so the group found its own
+- [x] At least two review papers. We use **three**: Zhou 2022 [1], Borghini 2014 [2], Kingphai & Moshfeghi 2025 [3]
 - [ ] Prefer **Q1** journals. If we claim Q1, record **ranking source, subject category and year** → see [`literature/references.md`](literature/references.md)
-- [ ] Explain how the two reviews **relate** (same methods? different applications? newer advances?)
+- [x] Explain how the reviews **relate** → citation chain [2] → [1] → [3]; see [`analysis/comparison-matrix.md`](analysis/comparison-matrix.md)
 - [ ] Original research papers may be read to check details; reference everything used
 
 ## Deliverables and marks
@@ -29,14 +29,14 @@ Study existing **review papers** on our topic, sort the techniques into a **taxo
 
 ### Part B rubric (50)
 
-| Criterion | Marks | What earns strong marks | Where in our repo |
-|-----------|------:|-------------------------|-------------------|
-| Background and topic understanding | 5 | Accurate, clear explanation of the BCI area | `report/outline.md` §I |
-| Taxonomy and classification | 12 | Logical, complete categories supported by papers | `taxonomy/` |
-| Technical mapping | 12 | Correctly explains methods, datasets, measures | `literature/*-notes.md` → §IV |
-| Comparison and critical analysis | 10 | Compares evidence and limits, not separate summaries | `analysis/comparison-matrix.md` |
-| Trends, gaps, proposed research | 8 | ≥3 supported gaps + 1 practical research proposal | `analysis/challenges-and-gaps.md` |
-| Writing, structure, references | 3 | Professional article layout, accurate citations | whole report |
+| Criterion | Marks | Our focus | Where in our repo |
+|-----------|------:|-----------|-------------------|
+| Background and topic understanding | 5 | Explain T6 and passive BCI accurately | `report/outline.md` §I |
+| Taxonomy and classification | 12 | Every branch traceable to a paper | `taxonomy/` |
+| Technical mapping | 12 | Methods, datasets, measures explained correctly | `literature/*-notes.md` → §IV |
+| Comparison and critical analysis | 10 | Cross-paper comparison, not three summaries | `analysis/comparison-matrix.md` |
+| Trends, gaps, proposed research | 8 | 3+ cited challenges, 1 feasible research question | `analysis/challenges-and-gaps.md` |
+| Writing, structure, references | 3 | Article layout, consistent IEEE citations | whole report |
 
 Taxonomy + technical mapping = 24/50, so those get the most effort.
 
