@@ -1,0 +1,19 @@
+# Copyrighted papers and lecture notes: share via the group drive, never commit
+*.pdf
+
+# Office temp / lock files
+~$*
+*.tmp
+*.bak
+
+# OS / editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Python (if anyone plots figures later)
+__pycache__/
+.venv/
+.ipynb_checkpoints/
