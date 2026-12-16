@@ -6,7 +6,7 @@ One page showing who does what. Roles stay the same across the semester, so ever
 
 | | **M1 — Lead / editor** | **M2 — Markers & preprocessing** | **M3 — Pipeline & features** | **M4 — Models & analysis** |
 |---|---|---|---|---|
-| **Admin** | Add members to GitHub; ask lecturer (topic approval, dates, page limits, 4-person group, A2 brief, motor-vs-T6 dataset); fill team table; keep timelines | Verify Q1 rankings on SCImago (fill table in `references.md`) | Create GitHub Issues for every task | Keep the meeting log |
+| **Admin** | Add members to GitHub; ask lecturer (A2 brief, motor-vs-T6 dataset). Settled: T6 approved, 4-person group OK, no page limit (keep it concise); fill team table; keep timelines | Verify Q1 rankings on SCImago (fill table in `references.md`) | Create GitHub Issues for every task | Keep the meeting log |
 | **A1 Part A** (checkpoint) | Finalise `part-A-progress-draft.md`, submit | Redraw taxonomy figure (draw.io/PPT) | Check citations + DOIs of [1]–[3] | Proofread |
 | **A1 Part B** (50) | Abstract, keywords, §I Introduction, §II Scope & Paper Selection, §VII Conclusion, reference list, final assembly | §III Taxonomy (figure + text), Table I markers, §IV-A signals & markers | §IV-B to IV-E, IV-G, IV-H (datasets, preprocessing, features, classical ML, evaluation, applications), Fig. 1 pipeline | §IV-F Deep learning, §V Comparison (Tables III–IV), §VI Trends, challenges, research question (Table V) |
 | **A1 Part C** (20) | Slides 1–4, 13 + deck formatting | Slides 5–6 | Slides 7–9 | Slides 10–12 |
@@ -18,7 +18,7 @@ One page showing who does what. Roles stay the same across the semester, so ever
 
 | Member | Name / GitHub (fill in) | Current task | Done? |
 |---|---|---|---|
-| M1 | | A1: full drafts of Part A, Part B (all sections) and Part C slides done; A2: intro, dataset, raw-signal figures, conclusion done. Waiting on lecturer answers + Q1 check | drafts ✓ |
+| M1 | | A1: full drafts of Part A, Part B (all sections) and Part C slides done; A2: intro, dataset, raw-signal figures, conclusion done. Topic approved. Still open: Q1 check (M2), A2 motor-vs-T6 question | drafts ✓ |
 | M2 | | A1: check + rewrite §III, §IV-A, slides 5–6 in `report-draft.md`; A2: write §4 Preprocessing | |
 | M3 | | A1: check + rewrite §IV-B to IV-E, IV-G, IV-H, slides 7–9; A2: write §5 Epochs + features | |
 | M4 | | A1: check + rewrite §IV-F, §V, §VI, slides 10–12; A2: write §6 Classification + evaluation | |

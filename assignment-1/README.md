@@ -3,8 +3,9 @@
 Summary of the brief *BCI Group Assignment 1 (v2)*. The original PDF is in the group drive, not in this repo.
 
 - **Type:** research and writing only. No coding, no system building, no data collection, no experiments.
-- **Due:** Week 8 (lecturer confirms exact dates and page limits). Weight: 15% of course (tentative).
-- **Group size in brief:** 5. **Our group:** 4. Ask the lecturer whether page limits or expectations change for a 4-person group.
+- **Due:** Week 8. Weight: 15% of course (tentative).
+- **Length:** no page limit, but the lecturer asked us not to overdo it. Target about 10–12 pages for the report.
+- **Group size in brief:** 5. **Our group:** 4, confirmed OK by the lecturer.
 
 ## What we must do
 
@@ -56,7 +57,7 @@ Layout: numbered headings, labelled figures and tables, in-text citations. Do no
 
 ## Final submission checklist
 
-- [ ] Topic approved by lecturer
+- [x] Topic approved by lecturer
 - [ ] Part A submitted
 - [ ] Every figure and table numbered, captioned and cited in text
 - [ ] Taxonomy is our own diagram, built from the papers (not copied)

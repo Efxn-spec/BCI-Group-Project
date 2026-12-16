@@ -7,7 +7,7 @@ Group workspace for a university **Brain–Computer Interaction (BCI)** course, 
 - **Final PMA** — improve on the baseline with alternative methods and compare: [`final-pma/`](final-pma/)
 
 **Topic:** T6 – Cognitive-State Monitoring (attention, mental workload, fatigue, concentration, vigilance)
-**Approval status:** ☐ pending  ☐ approved by lecturer on ____
+**Approval status:** ☑ approved by the lecturer
 
 **Review papers:**
 [1] Zhou et al. 2022 (IEEE TCDS) ·

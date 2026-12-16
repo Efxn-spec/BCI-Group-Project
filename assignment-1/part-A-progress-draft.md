@@ -8,7 +8,7 @@
 
 ## 1. Chosen topic
 
-**T6 – Cognitive-State Monitoring.** Approval: [approved by the lecturer on __ / pending].
+**T6 – Cognitive-State Monitoring.** Approved by the lecturer.
 
 Cognitive-state monitoring is a **passive BCI** application. Instead of the user sending deliberate commands, the system continuously estimates the user's mental state — mental workload, fatigue, drowsiness or attention — from brain and physiological signals [1, p. 799]. Typical uses are safety-critical operator jobs such as driving, flying and air-traffic control, where overload or drowsiness leads to errors [2, pp. 59–60], and adaptive computer systems that respond to the user's load [3, §III-D]. Our review focuses on **EEG-based** monitoring, the most widely used signal for this purpose [1], [3].
 

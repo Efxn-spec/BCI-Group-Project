@@ -7,7 +7,7 @@ pip install python-docx
 python tools/md_to_docx.py assignment-1/report/report-draft.md ..\Drafts\A1-PartB-Report.docx
 ```
 
-Build the Word copy **outside the repo** (names and matric numbers go only there). Page limit: [TBA by lecturer]; the draft is about 11 pages.
+Build the Word copy **outside the repo** (names and matric numbers go only there). No page limit, but the lecturer asked us not to overdo it: keep the final report at about 10–12 pages (the draft is about 11). When rewriting, replace text rather than add to it.
 
 **Working title (draft):** *EEG-Based Cognitive-State Monitoring for Passive Brain–Computer Interfaces: A Review of Neurophysiological Markers and Machine-Learning Methods*
 
