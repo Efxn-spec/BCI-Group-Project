@@ -20,7 +20,7 @@ The lecturer did not supply a starting paper for T6, so the group selected three
 Journal ranking: [Q_ — SCImago, category ______, 2022]
 
 [2] G. Borghini, L. Astolfi, G. Vecchiato, D. Mattia, and F. Babiloni, "Measuring neurophysiological signals in aircraft pilots and car drivers for the assessment of mental workload, fatigue and drowsiness," *Neurosci. Biobehav. Rev.*, vol. 44, pp. 58–75, 2014, doi: 10.1016/j.neubiorev.2012.10.003.
-Journal ranking: [Q_ — SCImago, category ______, 2014]
+Journal ranking: Q1 — SCImago, Behavioral Neuroscience (also Q1 in Cognitive Neuroscience, and Neuropsychology and Physiological Psychology), 2014
 
 [3] K. Kingphai and Y. Moshfeghi, "Mental workload assessment using deep learning models from EEG signals: A systematic review," *IEEE Trans. Cogn. Develop. Syst.*, vol. 17, no. 1, pp. 40–60, 2025, doi: 10.1109/TCDS.2024.3460750.
 Journal ranking: [Q_ — SCImago, category ______, 2024]

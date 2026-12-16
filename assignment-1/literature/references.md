@@ -20,18 +20,18 @@ Notes:
 
 ## Q1 verification (brief §4: give source, subject category and year)
 
-Not yet verified from the official site. SCImago blocks automated access, so a member needs to open these pages in a browser and fill in the table.
+SCImago shows a "verify you are human" check, so open the pages in a normal browser.
 
 | Paper | Ranking source | Subject category | Year checked | Quartile | Checked by / date |
 |-------|----------------|------------------|--------------|----------|-------------------|
-| [1] IEEE TCDS | SCImago (scimagojr.com) | | 2022 | | |
-| [2] Neurosci. Biobehav. Rev. | SCImago | | 2014 | | |
-| [3] IEEE TCDS | SCImago | | 2024 | | |
+| [1] IEEE TCDS | SCImago (scimagojr.com) | | 2022 | | M2 to fill |
+| [2] Neurosci. Biobehav. Rev. | SCImago (Scopus data as of March 2026) | Behavioral Neuroscience; Cognitive Neuroscience; Neuropsychology and Physiological Psychology | 2014 (also 2012, 2013, 2025) | **Q1** in all three | M1, 16 Dec 2026 |
+| [3] IEEE TCDS | SCImago | | 2024 | | M2 to fill |
 | (optional) [1]/[3] | Clarivate JCR (university library) | | | | |
 
-What we found so far (unofficial, to be confirmed):
-- **Neurosci. Biobehav. Rev.**: a SCImago category listing (Scopus data, March 2026) shows it as **Q1**, ranked 2nd in its category. The category name and the 2014 quartile still need confirming on the journal's own page.
-- **IEEE TCDS**: aggregator sites say SCImago **Q1** in *Artificial Intelligence* and *Software*. One site lists **Q2** in the Web of Science JCR *AI* category. Quartiles vary by source and category, so state exactly which one we use.
+Extra detail for [2]: ranked #2 of 94 in Behavioral Neuroscience (SJR 2025 = 3.060). Journal page: scimagojr.com, source id 18045.
+
+Still to confirm, **IEEE TCDS**: aggregator sites say SCImago **Q1** in *Artificial Intelligence* and *Software*, but one site lists **Q2** in the Web of Science JCR *AI* category. Quartiles vary by source and category, so state exactly which one we use.
 
 How to check: go to scimagojr.com → search the journal title → scroll to the **Quartiles** chart → hover the bar for the publication year → record category + quartile.
 

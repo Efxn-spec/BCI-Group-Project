@@ -18,8 +18,8 @@ One page showing who does what. Roles stay the same across the semester, so ever
 
 | Member | Name / GitHub (fill in) | Current task | Done? |
 |---|---|---|---|
-| M1 | | A1: full drafts of Part A, Part B (all sections) and Part C slides done; A2: intro, dataset, raw-signal figures, conclusion done. Topic approved. Still open: Q1 check (M2), A2 motor-vs-T6 question | drafts ✓ |
-| M2 | | A1: check + rewrite §III, §IV-A, slides 5–6 in `report-draft.md`; A2: write §4 Preprocessing | |
+| M1 | | A1 finished: Part A, Part B (with AI-use declaration), Part C slides, own Part D. Final Word/PowerPoint copies built outside the repo. A2: intro, dataset, raw-signal figures, conclusion done. Still open: A2 motor-vs-T6 question | A1 ✓ |
+| M2 | | A1: fill the **IEEE TCDS** SCImago quartile (2022, 2024) in `references.md`, Part A and report §II-A (Neurosci. Biobehav. Rev. done: Q1); read §III, §IV-A, slides 5–6; A2: write §4 Preprocessing | |
 | M3 | | A1: check + rewrite §IV-B to IV-E, IV-G, IV-H, slides 7–9; A2: write §5 Epochs + features | |
 | M4 | | A1: check + rewrite §IV-F, §V, §VI, slides 10–12; A2: write §6 Classification + evaluation | |
 

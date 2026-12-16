@@ -227,8 +227,9 @@ s = new_slide("Three reviews, three snapshots of one field", "M1", notes=(
     "citation chain: Kingphai and Moshfeghi cite both Borghini and Zhou. Because their literature "
     "ends around 2012, 2021 and 2023, we can track what changed. Borghini explains which markers "
     "change and why. Zhou explains the machine-learning pipeline. Kingphai is a systematic PRISMA "
-    "review of deep learning, and it adds the evaluation critique. [Add the Q1 rankings once "
-    "checked on SCImago.]"))
+    "review of deep learning, and it adds the evaluation critique. Neuroscience and Biobehavioral "
+    "Reviews was Q1 on SCImago in 2014 in all its categories. [Add the IEEE TCDS quartile once "
+    "checked.]"))
 rev = [("≈2012", "Borghini et al. [2]", "Neurosci. Biobehav. Rev., 2014",
         "Neurophysiology: EEG, blink and heart-rate markers of workload, fatigue and drowsiness in pilots and drivers"),
        ("≈2021", "Zhou et al. [1]", "IEEE TCDS, 2022",
