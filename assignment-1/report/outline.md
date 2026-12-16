@@ -1,6 +1,13 @@
 # Part B — Final Report Outline (50 marks)
 
-Draft each section as a separate Markdown file in this folder (`01-introduction.md`, …), then assemble the final article in Word or Overleaf. Page limit: [TBA by lecturer].
+**Full first draft: [`report-draft.md`](report-draft.md)** (all sections I–VII, Tables I–VI, Figs. 1–2 in [`figures/`](figures/)). Each owner now checks and rewrites their own sections in that file (owners below), then M1 rebuilds the Word copy:
+
+```powershell
+pip install python-docx
+python tools/md_to_docx.py assignment-1/report/report-draft.md ..\Drafts\A1-PartB-Report.docx
+```
+
+Build the Word copy **outside the repo** (names and matric numbers go only there). Page limit: [TBA by lecturer]; the draft is about 11 pages.
 
 **Working title (draft):** *EEG-Based Cognitive-State Monitoring for Passive Brain–Computer Interfaces: A Review of Neurophysiological Markers and Machine-Learning Methods*
 

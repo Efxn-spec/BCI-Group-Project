@@ -28,6 +28,8 @@ Full role splits, timelines and meeting logs: [`assignment-1/team-plan.md`](assi
 ## Repository map
 
 ```
+TASKS.md                       who does what (M1–M4), all assignments on one page
+tools/md_to_docx.py            turns a Markdown draft into an article-style Word file
 assignment-1/
 ├── README.md                  brief summary, marks, submission checklist
 ├── team-plan.md               roles, timeline, meeting log
@@ -41,14 +43,20 @@ assignment-1/
 ├── analysis/
 │   ├── comparison-matrix.md   paper-level and approach-level comparison
 │   └── challenges-and-gaps.md evidence-based challenges + candidate research questions
-├── report/outline.md          Part B skeleton (sections I–VII, owners, marks)
-├── presentation/plan.md       Part C slide plan and speaking roles
+├── report/
+│   ├── outline.md             Part B skeleton (sections I–VII, owners, marks)
+│   ├── report-draft.md        Part B full first draft (to be checked + rewritten by owners)
+│   └── figures/               Fig. 1 pipeline, Fig. 2 taxonomy + make_figures.py
+├── presentation/
+│   ├── plan.md                Part C slide plan and speaking roles
+│   └── build_slides.py        builds the draft deck (14 slides, speaker notes)
 └── reflections/TEMPLATE.md    Part D headings only (reflections stay OFF this repo)
 assignment-2/
 ├── README.md                  what was asked, pipeline, headline results, how to run
 ├── dataset.md                 PhysioNet EEGMMIDB facts, runs/labels, citation
 ├── team-plan.md               roles, tasks, timeline
 ├── methods/pipeline-explained.md  every processing step explained (+ oral questions)
+├── report/m1-sections.md      report draft: intro, dataset, raw signals, conclusion (M2–M4 add theirs)
 ├── code/                      Python pipeline (MNE + scikit-learn)
 ├── results/                   baseline tables + figures
 └── data/                      EEG files (NOT committed; see assignment-2/README.md)

@@ -1,0 +1,4 @@
+recording,event,meaning,count,mean_duration_s
+S001R03,T0,rest,15,4.2
+S001R03,T1,left fist,8,4.1
+S001R03,T2,right fist,7,4.1

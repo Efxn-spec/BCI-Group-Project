@@ -1,5 +1,7 @@
 # Part C — Group Presentation Plan (20 marks)
 
+**Draft deck:** built by [`build_slides.py`](build_slides.py) (`pip install python-pptx`, then `python build_slides.py ..\..\..\Drafts\A1-PartC-Slides.pptx`). Each slide's speaker notes hold a draft script. Speakers: rewrite your notes in your own words. Fill in the group number and names in PowerPoint only, never in this repo.
+
 Rubric: structure 4 · taxonomy and technical findings 7 · comparison and interpretation 5 · visuals 2 · team participation 2.
 Duration: [TBA] min + Q&A. Every member must have a meaningful speaking role.
 
